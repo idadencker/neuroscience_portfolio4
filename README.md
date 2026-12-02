@@ -1,4 +1,4 @@
-# Advanced Cognitive Neuroscience Portfolio Exam 2025: Investigating Fusiform Face Area (FFA) right hemisphere dominance in image processing across participants using Representational Similarity Analysis (RSA)
+# Advanced Cognitive Neuroscience Portfolio Exam 2024: Investigating Fusiform Face Area (FFA) right hemisphere dominance in image processing across participants using Representational Similarity Analysis (RSA)
 
 This repository holds code for portfolio 4. 
 
